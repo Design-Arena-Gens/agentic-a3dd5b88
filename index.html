@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Previsão de Chuva - Nova York</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Vai chover hoje em Nova York?</h1>
+        <p class="subtitle">
+          Dados de precipitação atualizados para <span id="data-referencia">...</span>
+        </p>
+      </header>
+
+      <section class="resultado" id="resultado">
+        <div class="status carregando">
+          <span class="loader" aria-hidden="true"></span>
+          <p>Consultando serviços meteorológicos...</p>
+        </div>
+      </section>
+
+      <section class="detalhes" id="detalhes" hidden>
+        <h2>Detalhes</h2>
+        <dl>
+          <div>
+            <dt>Probabilidade máxima de chuva</dt>
+            <dd id="probabilidade">--%</dd>
+          </div>
+          <div>
+            <dt>Total estimado de precipitação</dt>
+            <dd id="precipitacao">-- mm</dd>
+          </div>
+          <div>
+            <dt>Horário com maior chance</dt>
+            <dd id="horario-pico">--</dd>
+          </div>
+        </dl>
+      </section>
+
+      <footer>
+        <p>
+          Fonte: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+        </p>
+      </footer>
+    </main>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
